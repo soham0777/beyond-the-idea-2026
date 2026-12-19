@@ -1,146 +1,178 @@
 {
- "day1-banner": [
-  1600,
-  1200
- ],
- "day1-echoes": [
-  1600,
-  900
- ],
- "day1-echoes-mic": [
-  1600,
-  900
- ],
- "day1-ecoshine": [
-  1600,
-  1023
- ],
- "day1-agrosmart": [
-  1600,
-  1200
- ],
- "day2-demo": [
-  1600,
-  900
- ],
- "day2-demo-question": [
-  1600,
-  666
- ],
- "day2-demo-explain": [
-  1600,
-  1592
- ],
- "hall-shadow-seated": [
-  1280,
-  494
- ],
- "stage-lifelinkers": [
-  1600,
-  900
- ],
- "stage-lifelinkers-problem": [
-  1600,
-  1200
- ],
- "team-lifelinkers": [
-  1079,
-  551
- ],
- "stage-echoes": [
-  1600,
-  1200
- ],
- "stage-echoes-audience": [
-  1600,
-  1493
- ],
- "stage-coolway": [
-  1600,
-  1200
- ],
- "stage-coolway-team": [
-  1600,
-  1200
- ],
- "team-coolway": [
-  1600,
-  1200
- ],
- "stage-quantum": [
-  1600,
-  864
- ],
- "stage-quantum-explain": [
-  1600,
-  1238
- ],
- "stage-quantum-progress": [
-  1600,
-  1238
- ],
- "team-quantum": [
-  1600,
-  1407
- ],
- "team-wealthwise": [
-  1600,
-  1459
- ],
- "stage-vision-feedback": [
-  1600,
-  728
- ],
- "stage-vision": [
-  1600,
-  728
- ],
- "stage-vision-listen": [
-  1600,
-  728
- ],
- "stage-synergy-lesson": [
-  1600,
-  901
- ],
- "stage-synergy-point": [
-  1600,
-  901
- ],
- "stage-synergy": [
-  1600,
-  1200
- ],
- "team-synergy": [
-  1600,
-  1200
- ],
- "team-onco4ai": [
-  1080,
-  785
- ],
- "team-shadow": [
-  1280,
-  960
- ],
- "stage-tracex": [
-  1169,
-  656
- ],
- "team-tracex": [
-  1600,
-  1200
- ],
- "team-greenspark": [
-  1600,
-  1200
- ],
- "team-meghdoot": [
-  1600,
-  1354
- ],
- "team-skillbridge": [
-  1600,
-  939
- ]
+"day1-echoes-mic": [
+1600,
+900
+],
+"day1-echoes-talk": [
+1600,
+900
+],
+"day2-demo-explain": [
+1600,
+1592
+],
+"day2-demo-question": [
+1600,
+666
+],
+"day2-demo": [
+1600,
+900
+],
+"hall-coolway": [
+1600,
+1000
+],
+"hall-potdar": [
+1600,
+900
+],
+"hall-saini": [
+1600,
+900
+],
+"hall-shadow": [
+1280,
+504
+],
+"stage-coolway-podium": [
+1600,
+1200
+],
+"stage-coolway-team": [
+1600,
+1200
+],
+"stage-coolway": [
+1600,
+1200
+],
+"stage-echoes-audience": [
+1600,
+1408
+],
+"stage-echoes": [
+1600,
+1104
+],
+"stage-lifelinkers-problem": [
+1600,
+1104
+],
+"stage-lifelinkers": [
+1600,
+900
+],
+"stage-quantum-explain": [
+1600,
+1153
+],
+"stage-quantum-progress": [
+1600,
+1153
+],
+"stage-quantum": [
+1600,
+840
+],
+"stage-synergy-lesson": [
+1600,
+901
+],
+"stage-synergy-point": [
+1600,
+901
+],
+"stage-synergy": [
+1600,
+1140
+],
+"stage-tracex": [
+1169,
+656
+],
+"stage-vision-feedback": [
+1600,
+728
+],
+"stage-vision-listen": [
+1600,
+728
+],
+"stage-vision": [
+1600,
+728
+],
+"team-agrosmart": [
+1600,
+1000
+],
+"team-coolway": [
+1600,
+1000
+],
+"team-echoes": [
+1280,
+800
+],
+"team-ecoshine": [
+1600,
+1023
+],
+"team-greenspark": [
+1600,
+1000
+],
+"team-lifelinkers": [
+971,
+551
+],
+"team-meghdoot": [
+1600,
+1000
+],
+"team-onco4ai": [
+907,
+567
+],
+"team-quantum": [
+1600,
+1000
+],
+"team-shadow": [
+1600,
+1000
+],
+"team-skillbridge": [
+1600,
+1004
+],
+"team-synergy": [
+1600,
+1000
+],
+"team-tracex": [
+1600,
+1000
+],
+"team-vision": [
+1600,
+1001
+],
+"team-wealthwise": [
+1600,
+1000
+],
+"wall-faculty": [
+1600,
+1001
+],
+"wall-guests-1": [
+1600,
+1003
+],
+"wall-guests-2": [
+1600,
+1001
+]
 }

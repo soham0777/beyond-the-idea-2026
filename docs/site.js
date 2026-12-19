@@ -1,23 +1,7 @@
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-// Hero: the light drifts by itself until someone takes it.
-const panel=$('.panel');
-if(panel){
-  let mine=false,seen=true;
-  const put=(x,y)=>{panel.style.setProperty('--x',x+'%');panel.style.setProperty('--y',y+'%')};
-  const move=e=>{mine=true;const b=panel.getBoundingClientRect();put((e.clientX-b.left)/b.width*100,(e.clientY-b.top)/b.height*100)};
-  panel.addEventListener('pointermove',move);panel.addEventListener('pointerdown',move);
-  panel.addEventListener('pointerleave',()=>{mine=false});
-  new IntersectionObserver(([e])=>seen=e.isIntersecting).observe(panel);
-  let t=0,last=0;
-  const drift=now=>{const d=Math.min(now-last,50);last=now;if(!mine&&seen){t+=d/1000;put(50+32*Math.sin(t*.42),42+15*Math.sin(t*.63))}requestAnimationFrame(drift)};
-  if(!still)requestAnimationFrame(drift);
-  const b=$('#all');
-  b.addEventListener('click',()=>{const on=panel.classList.toggle('all');b.setAttribute('aria-pressed',on);b.textContent=on?'Back to one light':'Light the whole panel'});
-}
-
-// 76 lights: regroup the same dots and let each one travel to its new place.
+// 76 dots: regroup them and let each one travel to its new place.
 const lights=$('.lights');
 if(lights){
   const G=JSON.parse($('#groups').textContent);
@@ -49,10 +33,30 @@ if(shots.length){
   prev.onclick=()=>show(at-1);next.onclick=()=>show(at+1);close.onclick=()=>d.close();
   d.addEventListener('click',e=>{if(e.target.tagName==='FIGURE')d.close()});
   d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)});
-  $$('.parts .chip').forEach(c=>c.addEventListener('click',()=>{
-    $$('.parts .chip').forEach(o=>o.setAttribute('aria-pressed',o===c));
-    $$('.wall a').forEach(a=>a.hidden=c.dataset.part&&a.dataset.part!==c.dataset.part)}));
 }
+
+// Filter chips: teams by area, replies by team, photos by part of the event
+$$('[data-filter]').forEach(box=>box.addEventListener('click',e=>{
+  const c=e.target.closest('.chip');if(!c)return;
+  const [key,want]=Object.entries(c.dataset)[0];
+  $$('.chip',box).forEach(o=>o.setAttribute('aria-pressed',o===c));
+  $$(`.${box.dataset.filter}>*`).forEach(x=>x.hidden=!!want&&x.dataset[key]!==want)}));
+
+// Phones start with eight replies; without JavaScript all of them show.
+const notes=$('.notes');
+if(notes){notes.classList.add('short');['.more','[data-filter=notes]'].forEach(q=>$(q).addEventListener('click',()=>notes.classList.remove('short')))}
+
+// Chart tips: the same words are in the table under each chart.
+if($('[data-tip]')){
+  const tip=document.createElement('div');tip.id='tip';document.body.append(tip);
+  const show=e=>{const t=e.target.closest?.('[data-tip]');tip.classList.toggle('on',!!t);if(!t)return;
+    tip.textContent=t.dataset.tip;const b=tip.getBoundingClientRect();
+    tip.style.left=Math.max(8,Math.min(e.clientX+14,innerWidth-b.width-8))+'px';tip.style.top=(e.clientY>b.height+24?e.clientY-b.height-12:e.clientY+20)+'px'};
+  addEventListener('pointermove',show,{passive:true});addEventListener('pointerdown',show,{passive:true});addEventListener('scroll',()=>tip.classList.remove('on'),{passive:true});
+}
+
+// Small-screen menu closes after a choice
+$$('.bar details a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));
 
 // Toolkit: copy a message, print desk sheets
 $$('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{

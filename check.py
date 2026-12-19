@@ -67,9 +67,10 @@ for name, parts in ev["groups"].items():
         bad.append(f"{name} does not add up to {ev['registered']}")
 if sum(ev["departments"].values()) != ev["registered"]:
     bad.append("courses do not add up")
-for r in fb["ratings"]:
-    if r["five"] + r["four"] != fb["replies"]:
-        bad.append(f"ratings do not add up: {r['question']}")
+names = {t["team"] for t in teams}
+for r in fb["replies"]:
+    if set(r) - {"time", "team", "overall", "potdar", "saini", "learned", "suggestion"} or r["team"] not in names or not {r["overall"], r["potdar"], r["saini"]} <= set(range(1, 6)):
+        bad.append(f"feedback reply has a wrong team, rating or extra detail: {r['time']}")
 if [t["n"] for t in teams] != list(range(1, ev["teams"] + 1)) or sum("line" in t for t in teams) != ev["decks_uploaded"]:
     bad.append("team list and deck count do not agree")
 ids = {p["id"] for p in photos}
