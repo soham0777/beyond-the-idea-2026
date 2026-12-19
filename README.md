@@ -11,7 +11,7 @@ One question for everyone: will it work as a business?</p>
   <a href="https://soham0777.github.io/beyond-the-idea-2026/"><b>Open the site</b></a> ·
   <a href="https://soham0777.github.io/beyond-the-idea-2026/teams.html">The teams</a> ·
   <a href="https://soham0777.github.io/beyond-the-idea-2026/#feedback">All 44 replies</a> ·
-  <a href="https://soham0777.github.io/beyond-the-idea-2026/photos.html">44 photos</a> ·
+  <a href="https://soham0777.github.io/beyond-the-idea-2026/photos.html">46 photos</a> ·
   <a href="https://soham0777.github.io/beyond-the-idea-2026/toolkit.html">Run your own</a> ·
   <a href="https://soham0777.github.io/beyond-the-idea-2026/aathvan/">Turn your photo into a lamp</a>
 </p>
@@ -22,7 +22,7 @@ On 16 and 17 December 2026, Sanjivani University invited **Dr. Vidyasagar Potdar
 
 On the first day, the job was to say your idea in one sentence. On the second, teams walked onto the stage of the TEDx Hall and answered questions in front of everyone.
 
-<p align="center"><img src="docs/assets/img/event-banner.webp" width="70%" alt="The event banner: Sanjivani University organises an international workshop, Beyond the Idea, with guests Dr. Vidyasagar Potdar and Dr. Aarti Saini"></p>
+<p align="center"><img src="docs/assets/photos/all-thumbs.webp" width="100%" alt="About forty students, both guests and faculty on the stage of the TEDx Hall, under the event banner"></p>
 
 Most events end there. The photos stay on a phone, and the forms stay in a Drive. This repo is here so that this one does not.
 
@@ -35,7 +35,9 @@ Most events end there. The photos stay on a phone, and the forms stay in a Drive
 | **16** | pitch decks, collected in one queue |
 | **₹1.67 crore** | is what 13 teams asked for on their slides |
 | **44** | feedback replies, and **nobody gave less than 4 out of 5** |
+| **7** | teams say they have already built something |
 | **74** | certificates sent in one go, 0 failed |
+| **19** | students wrote about it on LinkedIn by 19 December |
 | **1** | student at the event desk, who was also pitching |
 
 > "Put your brain before using AI in any work"

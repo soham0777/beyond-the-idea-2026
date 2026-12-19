@@ -12,6 +12,7 @@ REPO = "https://github.com/soham0777/beyond-the-idea-2026"
 SITE = "https://soham0777.github.io/beyond-the-idea-2026/"
 P = {p["id"]: p for p in PHOTOS}
 TELL = REPO + "/issues/new?template=team-story.yml"
+POSTS = "https://www.linkedin.com/search/results/content/?keywords=%22Beyond%20the%20Idea%22%20Sanjivani%20University%20workshop"
 REMOVE = REPO + "/issues/new?template=photo-request.yml"
 SAID = FB["replies"]
 for t in TEAMS:
@@ -88,9 +89,9 @@ def rupees(lakh):
     return f"₹{lakh:g} lakh"
 
 
-def chips(name, kind, options, label, all_text="All"):
+def chips(name, kind, options, label, all_text="All", extra=""):
     buttons = "".join(f'<button class="chip" data-{kind}="{e(v)}" aria-pressed="false">{e(t)}</button>' for v, t in options)
-    return f'<div class="chips" data-filter="{name}" role="group" aria-label="{label}"><button class="chip" data-{kind}="" aria-pressed="true">{all_text}</button>{buttons}</div>'
+    return f'<div class="chips" data-filter="{name}" role="group" aria-label="{label}"><button class="chip" data-{kind}="" aria-pressed="true">{all_text}</button>{extra}{buttons}</div>'
 
 
 def chart(w, title, text, body, head, rows):
@@ -125,12 +126,18 @@ nums = "".join(f"<div><b>{n}</b><span>{t}</span></div>" for n, t in (
     (EV["decks_uploaded"], "pitch decks in one queue"), (crore.replace(" crore", " cr"), f"is what {len(asks)} teams asked for on their slides"),
     (f'{mean("overall"):.2f}', f"out of 5 for the workshop, from {len(SAID)} replies"), (EV["certificates_sent"], "certificates sent, none failed")))
 
-GUESTS = [("potdar", "Dr. Potdar smiling in front of a golden wood wall", "Stopped at one student's slide, \"From pain to measurable value\", and turned it into a lesson for the whole hall."),
-          ("saini", "Dr. Saini smiling in front of a golden wood wall", "Followed the pitches from the front row, then took the mic and put questions to the teams.")]
+GUESTS = [
+    ("potdar", "Dr. Vidyasagar Potdar in a black shirt and a red tie", "Leads the Blockchain R&D Lab at Curtin. Works on AI, blockchain and cyber security.",
+     "Stopped at one student's slide, \"From pain to measurable value\", and turned it into a lesson for the whole hall.",
+     [("$12M+", "in research funding"), ("23", "PhD students guided to the finish")]),
+    ("saini", "Dr. Aarti Saini speaks into a microphone, in a blue and grey saree", "Studies why people buy, and what AI changes in the classroom.",
+     "Followed the pitches from the front row, then took the mic and put questions to the teams.",
+     [("Editor", "at the South Asian Journal of Marketing"), ("Book", "on new trends in marketing, with Palgrave Macmillan")])]
 guests = "".join(
-    f'<article class="guest"><img src="assets/img/guest-{k}.webp" width="715" height="895" loading="lazy" alt="{a}"><div><h3>{g["name"]}</h3><p>{g["role"]}</p><p>{e(s)}</p>'
-    f'<p class="score">{mean(k):.2f} of 5</p><p style="margin-top:.2rem">{full(k)} of {len(SAID)} replies gave the session full marks.</p><p><a href="{g["link"]}">LinkedIn</a></p></div></article>'
-    for (k, a, s), g in zip(GUESTS, EV["guests"]))
+    f'<article class="guest"><img src="assets/img/guest-{k}.webp" width="880" height="1100" loading="lazy" alt="{a}"><div><h3>{g["name"]}</h3><p class="role">{g["role"]}</p><p>{e(work)}</p>'
+    f'<p class="did"><b>In the hall</b>{e(did)}</p><ul class="facts">{"".join(f"<li><b>{b}</b>{t}</li>" for b, t in facts)}<li><b>{mean(k):.2f}</b>out of 5 here. {full(k)} of {len(SAID)} replies gave full marks</li></ul>'
+    f'<p><a href="{g["link"]}">{g["name"]} on LinkedIn</a></p></div></article>'
+    for (k, a, work, did, facts), g in zip(GUESTS, EV["guests"]))
 
 DAYS = [("Day 1: say it in one sentence", [
     (7, "team-vision", "12:03", "The banner is up on the classroom screen. The first chairs fill, and the teams form."),
@@ -147,6 +154,7 @@ DAYS = [("Day 1: say it in one sentence", [
     (6, "stage-vision-feedback", "The ask", "₹2.5 lakh, for three months and a trial in five shops. Now explain every rupee."),
     (6, "hall-potdar", "16:10", "Dr. Potdar asks Skillbridge how they differ from the big names on their own slide."),
     (6, "wall-faculty", "17:53", "The pitches are over. Time for one more photo before the guests leave."),
+    (12, "all-thumbs", "All of us", "Two days in one picture. Students of pharmacy, engineering and management, both guests and the faculty."),
 ])]
 days = "".join(f'<div class="day"><h3>{title}</h3>' + "".join(
     f'<figure class="w{w}">{shot(pid, sizes="92vw" if w == 12 else "(max-width:760px) 92vw, 55vw")}<figcaption><time>{time}</time><span>{e(text)}</span></figcaption></figure>'
@@ -159,8 +167,13 @@ def face(t):
     return f'<img src="assets/slides/thumb/{t["key"]}-1.webp" width="1280" height="720" loading="lazy" alt="Slide from the {e(t["team"])} pitch deck">'
 
 
+
+def made_it(t):
+    return f'<span class="built">{e(t["built"])}</span>' if "built" in t else ""
+
+
 cards = "".join(
-    f'<li data-area="{t["area"]}"><a class="card" href="teams.html#{t["slug"]}"><span class="pic">{face(t)}</span><span class="no">{t["n"]}</span><h3>{name(t)}</h3>'
+    f'<li data-area="{t["area"]}"{" data-built=yes" if "built" in t else ""}><a class="card" href="teams.html#{t["slug"]}"><span class="pic">{face(t)}{made_it(t)}</span><span class="no">{t["n"]}</span><h3>{name(t)}</h3>'
     f'<p>{e(t["line"])}</p><p class="ask">{"Asked for " + rupees(t["ask_lakh"]) if t["ask_lakh"] else "No fixed ask yet"}</p></a></li>' for t in KNOWN)
 areas = [(a, a) for a in dict.fromkeys(t["area"] for t in KNOWN)]
 waiting = (f'<p class="wait"><b>Four teams are missing.</b> {", ".join(QUIET[:-1])} and {QUIET[-1]} signed up, but we have no slide and no photo from them. '
@@ -232,6 +245,14 @@ TEN = [
     ("How much do you need?", "And what will be true when the money is spent?"),
 ]
 
+# the one-sentence exercise starts with real ideas from the stage
+EX = [("Vision Squad!", "small shops", "stop selling their last bottle twice", "one stock count for the counter and online orders"),
+      ("Life Linkers", "older people and busy families", "take every medicine on time", "a box that rings and tells the family"),
+      ("Meghdoot", "farmers", "know when rain will reach their own field", "a weather station that stands on the farm"),
+      ("Shadow Protocol", "first-time job seekers", "spot a fake offer before they pay", "a risk score that explains itself"),
+      ("DermaSense", "nurses", "check a wound without lifting the dressing", "a foil strip and a small reader"),
+      ("Synergy", "people with a balcony garden", "keep their plants alive while they are away", "stored rain and a soil sensor")]
+
 LANES = [
     ("Day 1, 16 December",),
     ("11:07", "o", "While the first session runs, the attendance form and the certificate are started."),
@@ -289,7 +310,7 @@ page("index.html", "Beyond the Idea: two days, 20 student teams, one stage",
 
 <section><div class="wrap">
 <div class="nums">{nums}</div>
-<figure class="film" id="film"><video src="assets/video/two-days.mp4" poster="assets/video/two-days.webp" controls playsinline preload="none" width="1920" height="1080" aria-label="Short silent film of the two days, with captions on screen"></video>
+<figure class="film" id="film"><video src="assets/video/two-days.mp4" poster="assets/photos/all-thumbs.webp" controls playsinline preload="none" width="1920" height="1080" aria-label="Short silent film of the two days, with captions on screen"></video>
 <figcaption class="small">The two days in under a minute, from photos and clips by the students and the event desk. There is no sound.</figcaption></figure>
 </div></section>
 
@@ -297,6 +318,7 @@ page("index.html", "Beyond the Idea: two days, 20 student teams, one stage",
 <h2>Two guests who wanted proof, not promises</h2>
 <p class="lead">Sanjivani University invited them for an international workshop with a long name: Turning Innovation into a Viable Business. On the first day they taught. On the second, they sat down and listened to the pitches.</p>
 <div class="guests">{guests}</div>
+<p class="small">The portraits and profile facts come from the guests' own public pages, December 2026.</p>
 </div></section>
 
 <section id="days"><div class="wrap">
@@ -307,8 +329,8 @@ page("index.html", "Beyond the Idea: two days, 20 student teams, one stage",
 
 <section class="mist" id="teams"><div class="wrap">
 <h2>Meet the teams</h2>
-<p class="lead">They found their problems on farms, in hostels, hospitals, small shops and on the highway. Open a team to see its slides, its numbers and what its members said.</p>
-{chips("cards", "area", areas, "Show teams that work on")}
+<p class="lead">They found their problems on farms, in hostels, hospitals, small shops and on the highway. Most ideas are still a plan. {sum("built" in t for t in KNOWN)} teams say on their slides that they have already built something. Open a team to see its slides, its numbers and what its members said.</p>
+{chips("cards", "area", areas, "Show teams", f"All {len(KNOWN)}", f'<button class="chip" data-built="yes" aria-pressed="false">Already built something ({sum("built" in t for t in KNOWN)})</button>')}
 <ol class="cards">{cards}</ol>
 {waiting}
 </div></section>
@@ -322,6 +344,12 @@ page("index.html", "Beyond the Idea: two days, 20 student teams, one stage",
 <div class="notes">{notes}</div><button class="btn more">Show all {len(SAID)} replies</button>
 </div></section>
 
+<section id="after"><div class="wrap after">
+<div><b>{EV["linkedin_posts"]}</b><p>students told their own network about it on LinkedIn by 19 December. Several say the same thing in different words: having the idea is the easy part, the work starts after it.</p>
+<a class="btn line" href="{POSTS}">See the posts on LinkedIn</a></div>
+<figure><blockquote>Keep innovating, keep exploring, and keep believing in your ideas!</blockquote><figcaption>Dr. Aarti Saini, to the students, <a href="{EV["guests"][1]["link"]}recent-activity/all/">on LinkedIn</a> after the workshop</figcaption></figure>
+</div></section>
+
 <section class="mist" id="numbers"><div class="wrap">
 <h2>The event in numbers</h2>
 <p class="lead">Everything we could count, from the sign-up sheet, the upload form, the slides and the feedback. Point at a bar for the detail, or open the table below it.</p>
@@ -333,6 +361,13 @@ page("index.html", "Beyond the Idea: two days, 20 student teams, one stage",
 <h2>Ten questions every idea has to answer</h2>
 <p class="lead">The guests did not start with slides. They started with questions. Here they are in our own words. Answer all ten, and you have a pitch too.</p>
 <ol class="ten">{ten}</ol>
+<div class="pitch" id="pitch"><div><h3 class="sub">Try question one yourself</h3><p>This was the Day 1 exercise: your whole idea in one sentence. Fill in three boxes and read it out loud.</p>
+<label for="p1">We help</label><input type="text" id="p1" maxlength="80" autocomplete="off" placeholder="{EX[0][1]}">
+<label for="p2">to</label><input type="text" id="p2" maxlength="90" autocomplete="off" placeholder="{EX[0][2]}">
+<label for="p3">with</label><input type="text" id="p3" maxlength="90" autocomplete="off" placeholder="{EX[0][3]}"></div>
+<div class="line"><p id="line" aria-live="polite">We help <b>{EX[0][1]}</b> to <b>{EX[0][2]}</b> with <b>{EX[0][3]}</b>.</p><p id="count">This is the idea of {EX[0][0]}, in our words.</p>
+<div class="go"><button class="btn" data-copy="line">Copy</button><button class="btn line" id="other">Show another team</button></div></div>
+<script type="application/json" id="examples">{json.dumps(EX, ensure_ascii=False)}</script></div>
 </div></section>
 
 <section id="made"><div class="wrap">
@@ -376,7 +411,7 @@ page("index.html", "Beyond the Idea: two days, 20 student teams, one stage",
 <div class="cert"><img src="assets/img/certificate-sample.webp" width="1600" height="1131" alt="Sample certificate of participation" loading="lazy"><span aria-live="polite">Your Name Here</span></div></div>
 </div></section>
 
-<section class="thanks navy"><img src="assets/img/wall-faculty-wide.webp" width="1800" height="900" loading="lazy" alt="{e(P["wall-faculty"]["alt"])}"><div class="wrap">
+<section class="thanks navy"><img src="assets/photos/all-hall.webp" width="{SIZE["all-hall"][0]}" height="{SIZE["all-hall"][1]}" loading="lazy" alt="{e(P["all-hall"]["alt"])}"><div class="wrap">
 <h2>You have an idea too. Go beyond it.</h2>
 <p class="lead">Thank you to Dr. Potdar and Dr. Saini for the questions, to the faculty and Sanjivani University for the stage, and to the {EV["registered"]} students who signed up to find out.</p>
 <div class="go"><a class="btn" href="{REPO}">Open the repo on GitHub</a><a class="btn line" href="toolkit.html">Run your own event</a></div>
@@ -395,7 +430,7 @@ for t in KNOWN:
     entries += f'''<article class="team" id="{t["slug"]}"><div>
 <div class="spread"><div>{pics}</div><div><span class="no">{t["n"]}</span><h2>{name(t)}</h2>
 <p class="lead">{e(t["line"])}</p>
-<dl><div><dt>The problem</dt><dd>{e(t["problem"])}</dd></div><div><dt>Their answer</dt><dd>{e(t["answer"])}</dd></div><div><dt>Proof so far</dt><dd>{e(t["proof"])}</dd></div><div><dt>The ask</dt><dd class="money">{money}</dd></div></dl></div></div>
+<dl><div><dt>The problem</dt><dd>{e(t["problem"])}</dd></div><div><dt>Their answer</dt><dd>{e(t["answer"])}</dd></div><div><dt>Proof so far</dt><dd>{f'<b class="built">{e(t["built"])}</b> ' if "built" in t else ""}{e(t["proof"])}</dd></div><div><dt>The ask</dt><dd class="money">{money}</dd></div></dl></div></div>
 <div class="slides">{"".join(slide(t, i) for i in rest)}</div>
 <h3>What they say they learned</h3>
 <div class="said">{said}</div>

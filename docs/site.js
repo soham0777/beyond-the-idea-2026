@@ -20,6 +20,19 @@ if(lights){
 $('#dim')?.addEventListener('input',e=>e.target.closest('.lamp').style.setProperty('--on',e.target.value/100));
 $('#name')?.addEventListener('input',e=>{$('.cert span').textContent=e.target.value||'Your Name Here'});
 
+// One-sentence exercise: empty boxes show an idea from the stage
+const pitch=$('#pitch');
+if(pitch){
+  const EX=JSON.parse($('#examples').textContent),F=$$('input',pitch);let n=0;
+  const say=()=>{
+    const bold=F.map(i=>{const b=document.createElement('b');b.textContent=i.value.trim()||i.placeholder;return b});
+    $('#line').replaceChildren('We help ',bold[0],' to ',bold[1],' with ',bold[2],'.');
+    const words=$('#line').textContent.split(/\s+/).length,mine=F.some(i=>i.value.trim());
+    $('#count').textContent=!mine?`This is the idea of ${EX[n][0]}${/[.!?]$/.test(EX[n][0])?'':','} in our words.`:F.some(i=>!i.value.trim())?'Fill in all three boxes.':`${words} words. `+(words<=25?'Say it out loud, then ask someone to repeat it.':'Too long to repeat. Cut it to 25 words or fewer.')};
+  F.forEach(i=>i.addEventListener('input',say));
+  $('#other').addEventListener('click',()=>{n=(n+1)%EX.length;F.forEach((i,k)=>{i.value='';i.placeholder=EX[n][k+1]});say()});
+}
+
 // Photo viewer: works on every link to a big photo; without JavaScript the link just opens the photo.
 const shots=$$('a[data-cap]');
 if(shots.length){

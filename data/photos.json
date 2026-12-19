@@ -1,4 +1,6 @@
 [
+  {"id": "all-thumbs", "part": "Everyone", "time": "17 Dec", "caption": "The whole room in one picture: the teams, both guests and the faculty in the TEDx Hall.", "alt": "About forty students in university blazers, both guests and faculty stand on the stage under the event banner, and one student kneels in front with a thumb up"},
+  {"id": "all-hall", "part": "Everyone", "time": "17 Dec", "caption": "And once more, a little less serious.", "alt": "The same group on the stage of the TEDx Hall, some of them clapping or with thumbs up"},
   {"id": "team-vision", "part": "Day 1", "time": "16 Dec, 12:03 PM", "caption": "Vision Squad! next to the banner, with the first chairs out.", "alt": "Three students in grey university shirts stand beside a screen with the event banner"},
   {"id": "team-echoes", "part": "Day 1", "time": "16 Dec", "caption": "Echoes try the hardest sentence of the day: \"We help this customer solve this problem.\"", "alt": "Four students stand in front of a screen that reads Anatomy of a value proposition"},
   {"id": "day1-echoes-mic", "part": "Day 1", "time": "16 Dec", "caption": "Then they pass the mic and say it again, shorter.", "alt": "A student speaks into a microphone while three teammates listen"},
