@@ -18,7 +18,7 @@ An idea is like this panel: blank, until someone puts a light behind it.</p>
 
 On 16 and 17 December 2026, Sanjivani University invited **Dr. Vidyasagar Potdar** (Curtin University, Australia) and **Dr. Aarti Saini** (Shaheed Bhagat Singh College, University of Delhi) for an international workshop called *Beyond the Idea: Turning Innovation into a Viable Business*.
 
-On the first day, every team had to say its idea in one sentence. On the second, they said it on the stage of the TEDx Hall, and then answered questions in front of everyone.
+On the first day, the job was to say your idea in one sentence. On the second, teams walked onto the stage of the TEDx Hall and answered questions in front of everyone.
 
 <p align="center"><img src="docs/assets/img/event-banner.webp" width="70%" alt="The event banner: Sanjivani University organises an international workshop, Beyond the Idea, with guests Dr. Vidyasagar Potdar and Dr. Aarti Saini"></p>
 

@@ -75,7 +75,7 @@ lights = "".join(f'<div><div class="dots">{"<i></i>" * n}</div><p><b>{n}</b>{nam
 MOMENTS = [
     ("Day 1: learn it in the classroom",),
     ("w7", "day1-banner", "12:03", "The banner is up on the classroom screen. Students sign in on their phones, pick a team and take a seat."),
-    ("w5", "day1-echoes-mic", "Afternoon", "Every team stands up and says its idea in one sentence: who it helps, with what, and how. It sounds easy until you hold the mic."),
+    ("w5", "day1-echoes-mic", "Afternoon", "Teams stand up and say their idea in one sentence: who it helps, with what, and how. It sounds easy until you hold the mic."),
     ("w5", "day1-ecoshine", "14:21", "Team after team, the same test. If the room can repeat your sentence back, it is clear enough."),
     ("w7", "day1-agrosmart", "15:37", "Worksheets open, ten questions to answer, one slide for each."),
     ("Day 2: stand up and sell it",),
