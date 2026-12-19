@@ -1,0 +1,14 @@
+name: Change or remove something about me
+description: A photo, a quote or a team detail. No reason needed.
+title: "Please change: "
+body:
+  - type: markdown
+    attributes: {value: "This request is public. For a private one, message Soham: https://www.linkedin.com/in/soham-kadu-/"}
+  - type: input
+    id: which
+    attributes: {label: Which photo or text?, placeholder: "A link, or where it is on the page"}
+    validations: {required: true}
+  - type: dropdown
+    id: what
+    attributes: {label: What should we do?, options: [Remove it, Blur me, Correct the text]}
+    validations: {required: true}

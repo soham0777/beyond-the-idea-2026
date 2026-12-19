@@ -1,0 +1,22 @@
+{
+  "name": "Beyond the Idea: Turning Innovation into a Viable Business",
+  "kind": "International Workshop",
+  "dates": "16 and 17 December 2026",
+  "venue": "TEDx Hall, Sanjivani University, Kopargaon, Maharashtra, India",
+  "guests": [
+    {"name": "Dr. Vidyasagar Potdar", "role": "Associate Professor, Curtin University, Australia", "link": "https://www.linkedin.com/in/vidy-potdar/"},
+    {"name": "Dr. Aarti Saini", "role": "Associate Professor, Shaheed Bhagat Singh College, University of Delhi, India", "link": "https://www.linkedin.com/in/aartisaini-e/"}
+  ],
+  "registered": 76,
+  "teams": 20,
+  "decks_uploaded": 16,
+  "certificates_sent": 74,
+  "certificates_failed": 0,
+  "groups": {
+    "School": {"Engineering and Technology": 38, "Commerce and Management": 26, "Pharmaceutical Sciences": 12},
+    "Year": {"First year": 40, "Second year": 28, "Third year": 8},
+    "Women and men": {"Women": 34, "Men": 42},
+    "Days": {"Ticked both days": 52, "Ticked only Day 1": 24}
+  },
+  "departments": {"B.Pharm": 12, "B.Tech (AI-ML)": 10, "B.Tech (Cyber Security)": 10, "MBA": 9, "B.Com": 8, "BBA": 8, "Mechanical Engineering": 7, "Integrated B.Tech": 5, "B.Tech (AI-DS)": 3, "B.Tech (CSE)": 3, "Integrated M.Tech": 1}
+}

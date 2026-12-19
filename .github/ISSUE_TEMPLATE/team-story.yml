@@ -1,0 +1,21 @@
+name: Light up my team's panel
+description: You were in one of the 20 teams. Add your photo and your one sentence.
+title: "Team story: "
+body:
+  - type: input
+    id: team
+    attributes: {label: Team name}
+    validations: {required: true}
+  - type: textarea
+    id: line
+    attributes: {label: Your idea in one sentence, placeholder: "We help [who] with [what], so that [what gets better]."}
+    validations: {required: true}
+  - type: textarea
+    id: photo
+    attributes: {label: One photo, description: Drag it into the box. Issues are public, so please leave out phone numbers and emails.}
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Before you send
+      options:
+        - {label: Everyone in the photo is fine with it being public., required: true}

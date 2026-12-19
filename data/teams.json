@@ -1,0 +1,22 @@
+[
+ {"n":1,"team":"Life Linkers","idea":"MedAlert","field":"Health","line":"Medicine reminders that help senior citizens and busy families never miss a dose.","note":"First team on stage, at 2:36 PM.","photo":"team-lifelinkers"},
+ {"n":2,"team":"Echoes","idea":"Echoes","field":"Travel","line":"An app that turns places into living communities, with first-hand stories, tips and warnings pinned to each spot.","note":"Their slide showed 25+ survey responses, and still said \"Concept phase\".","photo":"stage-echoes"},
+ {"n":3,"team":"CoolWay Infra","idea":"CoolWay","field":"Road safety","line":"Cooling road coatings that keep tyres from overheating on long highways, so fewer of them burst.","note":"They played a film of a tyre glowing red, then cooling down.","photo":"team-coolway"},
+ {"n":4,"team":"Quantum Shield","idea":"Hybrid post-quantum cryptography","field":"Cyber security","line":"Locks data with an old method and a quantum-safe one together, so an attacker must break both.","note":"They came with a working prototype.","photo":"team-quantum"},
+ {"n":5,"team":"Wealthwise","idea":"Finnova","field":"Money","line":"Helps hostel students track cash and UPI spending, check scam messages and learn money basics.","note":"They picked a problem they live with every month.","photo":"team-wealthwise"},
+ {"n":6,"team":"Vision Squad!","idea":"Dukan Sense","field":"Retail","line":"One stock count for a small shop's counter and its online orders, with suggestions from past bills.","note":"Showed the real software on the morning of Day 2, then asked for ₹2.5 lakh on stage.","photo":"stage-vision"},
+ {"n":7,"team":"Synergy","idea":"Rainzy","field":"Home","line":"Stores rainwater and drips it to balcony plants when the soil is dry. No plug needed.","note":"Their own slide said \"Evidence: none recorded yet\", with 20 home interviews planned.","photo":"team-synergy"},
+ {"n":8,"team":"Onco4AI","idea":"Onco4AI","field":"Biotech","line":"A digital twin that finds the best recipe for a medicine batch on a computer, before a costly real run.","note":"Their slide puts one failed batch at ₹17 lakh to over ₹5 crore.","photo":"team-onco4ai"},
+ {"n":9,"team":"Pharma Innovators"},
+ {"n":10,"team":"Shadow Protocol","idea":"ScamShield","field":"Online safety","line":"Paste a job offer and get a risk score with clear reasons, before you pay or share documents.","note":"A line on their slide: \"Do not add made-up numbers.\"","photo":"team-shadow"},
+ {"n":11,"team":"TraceX","idea":"TraceX","field":"Digital forensics","line":"Helps investigators spot tampered evidence and rebuild the timeline of a cybercrime.","note":"A team of three, with one owner each for technology, research and sales.","photo":"team-tracex"},
+ {"n":12,"team":"Kisan Smart"},
+ {"n":13,"team":"DermaSense","idea":"DermaSense","field":"Wound care","line":"A foil strip and a small reader that tell a nurse when a dressing needs changing, without peeling it off.","note":"Soham's own team. The picture is their CAD model.","image":"derma-banner","link":"https://github.com/soham0777/dermasense-vishwakarma-2026"},
+ {"n":14,"team":"Green Spark","idea":"MindShield","field":"Wellbeing","line":"Stress check-ins, food guidance and a path to real experts for people at work.","note":"Health records stay private from the employer. They put that on the slide.","photo":"team-greenspark"},
+ {"n":15,"team":"Medifind Healthcare Technology"},
+ {"n":16,"team":"Meghdoot","idea":"Smart Weather Station","field":"Farming","line":"Weather readings and rain prediction for one farm, not the whole region.","note":"Their team slide: \"Four minds. Five capabilities.\"","photo":"team-meghdoot"},
+ {"n":17,"team":"Smarthach Technologies"},
+ {"n":18,"team":"Eco-Shine Technologies","idea":"Eco-Shine","field":"Home","line":"An eco-friendly stain remover for everyday clothes.","note":"They wrote down what evidence would make them drop the idea.","photo":"day1-ecoshine"},
+ {"n":19,"team":"Skillbridge","idea":"SkillBridge","field":"Jobs","line":"Finds a job seeker's skill gaps, then builds a learning path with real tasks.","note":"\"From knowing your skills to proving your skills.\"","photo":"team-skillbridge"},
+ {"n":20,"team":"Agro Smart","idea":"Agro Smart","field":"Farming","line":"A soil sensor that tells a farmer when to water, and how much.","note":"The first deck to arrive, at 11:59 AM.","photo":"day1-agrosmart"}
+]

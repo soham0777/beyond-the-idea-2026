@@ -1,0 +1,22 @@
+[
+ {
+  "title": "Send your deck",
+  "when": "Pitch day, before lunch.",
+  "text": "🎤 *Pitches start after lunch in [HALL]*\n\nTeam leaders, please upload your deck here 👇\n[FORM LINK]\n\n✅ One file: PowerPoint or PDF, up to 100 MB\n✅ Put videos inside the file, no internet links\n✅ Name the file with your team name\n⏰ *Deadline: before the lunch break ends*\n🔁 Changed it? Upload again. We use your newest file.\n\n*Order of teams*\n1. [TEAM]\n2. [TEAM]\n3. [TEAM]\n\nAll decks run from one laptop in this order. Be near the stage when the team before you starts. No laptops or cables on stage.\n\nAll the best! 🚀"
+ },
+ {
+  "title": "Be there on time",
+  "when": "One hour before.",
+  "text": "📍 *Everyone, please be seated in [HALL] by [TIME].*\n\nThe first team starts right after that. Phones on silent, best questions ready. See you inside!"
+ },
+ {
+  "title": "Feedback and photos",
+  "when": "The last evening.",
+  "text": "🎓 *One last step to get your certificate*\n\n*Step 1: feedback form* (each student, 2 minutes)\n👉 [FORM LINK]\nWrite your full name exactly as you want it on the certificate.\n\n*Step 2: share your photos and videos*\n👉 [FOLDER LINK]\nName them like this: TeamName_YourName_1.jpg\n\nWe may use the photos on a public page about the event. Tell us if you do not want to be in it.\n\n⏰ *Deadline: [DAY], 11:59 PM*\n\nThank you for two great days! 🙏"
+ },
+ {
+  "title": "Certificates are out",
+  "when": "After the send, once you have checked for bounced emails.",
+  "text": "✅ *All certificates have been sent.*\n\nPlease check your email, and the spam folder too. The subject starts with your first name.\n\nName spelled wrong, or nothing there by tonight? Reply to the email or message me.\n\nShare it with one thing you learned. We would love to read it!"
+ }
+]

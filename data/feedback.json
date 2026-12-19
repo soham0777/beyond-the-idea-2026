@@ -1,0 +1,26 @@
+{
+  "replies": 44,
+  "teams_heard_from": 16,
+  "counted_at": "19 December 2026, before the form closed. One student replied twice, so 44 replies came from 43 students.",
+  "ratings": [
+    {"question": "The workshop overall", "five": 28, "four": 16, "lower": 0},
+    {"question": "Dr. Vidyasagar Potdar's session", "five": 31, "four": 13, "lower": 0},
+    {"question": "Dr. Aarti Saini's session", "five": 34, "four": 10, "lower": 0}
+  ],
+  "learned": [
+    {"team": "Meghdoot", "text": "Put your brain before using AI in any work"},
+    {"team": "TraceX", "text": "As I am from the technical background I was not knowing that our project can also be seen as an business model and that was the great experience."},
+    {"team": "Vision Squad!", "text": "i really knew and had a confidence to present something on stage but never knew what to present but after this workshop I guess now I have a idea!!! Thank you sir and mam!"},
+    {"team": "Onco4AI", "text": "The most important thing I learned is that having a great technology or innovative idea is not enough to build a successful startup. We must first understand the actual customer problem, validate it with evidence, identify our target market, and develop a sustainable business model."},
+    {"team": "Quantum Shield", "text": "10 steps roadmap to pitch a startup idea in short but effective way !!"},
+    {"team": "Vision Squad!", "text": "Just having an Idea will not working until we work on it and go through various difficulties."},
+    {"team": "Wealthwise", "text": "I learned to recognize opportunities, be ready to grab them, and turn innovative ideas into successful businesses by understanding market needs."},
+    {"team": "Quantum Shield", "text": "Actually about what process we need to go through for the pitching as it was 1st time for me to experience so overall it was the best one"},
+    {"team": "Synergy", "text": "Preciseness while presenting your problem"}
+  ],
+  "change": [
+    {"ask": "Give it more time", "team": "Green Spark", "text": "I think 2days are not enough for this, but It's really helpful."},
+    {"ask": "Look after first-timers", "team": "Green Spark", "text": "More time and more attention towards the new student who are attending the workshop for the first time."},
+    {"ask": "More practice, more mentors", "team": "Skillbridge", "text": "It would be even better if we could have more practical activities, real-life business case studies, and opportunities to present and discuss our ideas with mentors."}
+  ]
+}

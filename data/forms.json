@@ -1,0 +1,42 @@
+[
+ {
+  "title": "1. Attendance and team",
+  "why": "Opens on the first morning. The name goes on the certificate, so the form says so.",
+  "questions": [
+   "Full name",
+   "Personal email",
+   "Mobile number",
+   "Gender",
+   "PRN number (the student ID)",
+   "School or faculty",
+   "Program",
+   "Department",
+   "Current year",
+   "Days attended (tick every day)",
+   "Team name (dropdown)"
+  ]
+ },
+ {
+  "title": "2. Pitch deck upload",
+  "why": "Opens on pitch day. Only the team leader fills it in. PowerPoint or PDF, up to 100 MB, videos inside the file.",
+  "questions": [
+   "Team leader's name",
+   "Team name (dropdown)",
+   "The deck (file upload)"
+  ]
+ },
+ {
+  "title": "3. Feedback and team photo",
+  "why": "Opens on the last evening, while people still remember.",
+  "questions": [
+   "Full name",
+   "Team name (dropdown)",
+   "A team photo (file upload)",
+   "How would you rate the workshop? (1 to 5)",
+   "How useful was the first guest's session? (1 to 5)",
+   "How useful was the second guest's session? (1 to 5)",
+   "What is the most important thing you learned?",
+   "Any suggestions for next time? (optional)"
+  ]
+ }
+]
